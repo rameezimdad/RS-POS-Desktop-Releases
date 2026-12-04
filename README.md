@@ -2,6 +2,38 @@
 
 Retail point of sale for shops: sale, purchase, returns, quotations, stock, customers, suppliers, cash book, ledgers, expenses, cheques, salary and reports. It works offline on one Windows PC.
 
+## Who can use it
+
+### Best fit: ready out of the box
+
+| Business | Why it fits |
+|---|---|
+| 📱 Mobile shops & accessories | IMEI numbers, make / model, barcode, sale returns, credit customers |
+| 💻 Computer, electronics & IT accessories | IMEI / serial, brand and model, quotations, returns |
+| 🔧 Auto parts & spare parts | Make, model and **bin location** (rack number), thousands of items, mechanics on credit |
+| 🔩 Hardware, sanitary, electric & paint stores | Retail and wholesale rate, contractors on credit, bilty for goods sent out |
+| 🚚 Wholesalers & distributors | 5 price levels, credit limit and credit days, salesman targets, bilty / cargo, branches and stock transfer |
+
+### Good fit: everyday buying and selling
+
+- 🛒 General store, kiryana, mini mart: barcode, thermal receipt, hold bill, low stock alerts
+- ✏️ Stationery and book shops
+- 💄 Cosmetics shops
+- 🍽️ Crockery and household shops
+- 🎁 Gift and toy shops
+- 🧾 Sales-tax registered shops: NTN, sales tax %, tax invoice
+
+### Not covered yet
+
+- 💊 Pharmacy / medical store: no batch number and expiry date tracking yet
+- 👕 Garments and shoes: no size and colour variants yet
+- 🍔 Restaurant and cafe: no tables, kitchen orders (KOT) or recipes
+- 🏥 Clinics, schools, salons and other service businesses: this is an inventory and sales system, not appointments
+
+### Every business also gets
+
+Cash book, customer and supplier ledgers, expenses, cheques, bank vouchers, employee salary, and alerts (money to receive, money to pay, low stock, salary due, cheques due) on screen, as Windows notifications and on WhatsApp.
+
 ## Download
 
 Go to **[Releases](../../releases/latest)** and download **`RS-POS-Setup-x.y.z.exe`**.
