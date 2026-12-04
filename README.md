@@ -55,6 +55,14 @@ The first start takes about a minute while the database is prepared. After that 
 
 Open **File › Settings › Demo data** and click **Add demo data**. It adds sample products, customers, suppliers, sales, purchases, vouchers, cheques and employees. Click **Delete demo data** to remove them again; anything you used in your own entries is kept.
 
+## <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/key.svg" width="16" height="16" alt=""> Licence
+
+- The first time RS POS opens, enter your licence key or press **Start 7-day free trial** (the trial needs the internet once).
+- **One key runs every PC of your shop**, as long as they use the same database.
+- After that RS POS works offline. It only needs the internet once a month, so renewals reach it.
+- Your licence, its end date and a **Move licence** button are in **File › License**. Moving to a new shop or a new main PC keeps the same end date.
+- To buy or renew a key: WhatsApp https://wa.me/923435347417
+
 ## <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/clock-rotate-left.svg" width="16" height="16" alt=""> Backup and restore
 
 Open **File › Backup & Restore**.
