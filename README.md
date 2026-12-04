@@ -4,37 +4,37 @@ Retail point of sale for shops: sale, purchase, returns, quotations, stock, cust
 
 ## Who can use it
 
-### Best fit: ready out of the box
+### <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/star.svg" width="16" height="16" alt=""> Best fit: ready out of the box
 
 | Business | Why it fits |
 |---|---|
-| 📱 Mobile shops & accessories | IMEI numbers, make / model, barcode, sale returns, credit customers |
-| 💻 Computer, electronics & IT accessories | IMEI / serial, brand and model, quotations, returns |
-| 🔧 Auto parts & spare parts | Make, model and **bin location** (rack number), thousands of items, mechanics on credit |
-| 🔩 Hardware, sanitary, electric & paint stores | Retail and wholesale rate, contractors on credit, bilty for goods sent out |
-| 🚚 Wholesalers & distributors | 5 price levels, credit limit and credit days, salesman targets, bilty / cargo, branches and stock transfer |
+| <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/mobile-screen.svg" width="16" height="16" alt=""> Mobile shops & accessories | IMEI numbers, make / model, barcode, sale returns, credit customers |
+| <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/laptop.svg" width="16" height="16" alt=""> Computer, electronics & IT accessories | IMEI / serial, brand and model, quotations, returns |
+| <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/wrench.svg" width="16" height="16" alt=""> Auto parts & spare parts | Make, model and **bin location** (rack number), thousands of items, mechanics on credit |
+| <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/toolbox.svg" width="16" height="16" alt=""> Hardware, sanitary, electric & paint stores | Retail and wholesale rate, contractors on credit, bilty for goods sent out |
+| <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/truck.svg" width="16" height="16" alt=""> Wholesalers & distributors | 5 price levels, credit limit and credit days, salesman targets, bilty / cargo, branches and stock transfer |
 
-### Good fit: everyday buying and selling
+### <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/thumbs-up.svg" width="16" height="16" alt=""> Good fit: everyday buying and selling
 
-- 🛒 General store, kiryana, mini mart: barcode, thermal receipt, hold bill, low stock alerts
-- ✏️ Stationery and book shops
-- 💄 Cosmetics shops
-- 🍽️ Crockery and household shops
-- 🎁 Gift and toy shops
-- 🧾 Sales-tax registered shops: NTN, sales tax %, tax invoice
+- <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/cart-shopping.svg" width="16" height="16" alt=""> General store, kiryana, mini mart: barcode, thermal receipt, hold bill, low stock alerts
+- <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/pen.svg" width="16" height="16" alt=""> Stationery and book shops
+- <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/pump-soap.svg" width="16" height="16" alt=""> Cosmetics shops
+- <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/utensils.svg" width="16" height="16" alt=""> Crockery and household shops
+- <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/gift.svg" width="16" height="16" alt=""> Gift and toy shops
+- <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/receipt.svg" width="16" height="16" alt=""> Sales-tax registered shops: NTN, sales tax %, tax invoice
 
-### Not covered yet
+### <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/circle-xmark.svg" width="16" height="16" alt=""> Not covered yet
 
-- 💊 Pharmacy / medical store: no batch number and expiry date tracking yet
-- 👕 Garments and shoes: no size and colour variants yet
-- 🍔 Restaurant and cafe: no tables, kitchen orders (KOT) or recipes
-- 🏥 Clinics, schools, salons and other service businesses: this is an inventory and sales system, not appointments
+- <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/pills.svg" width="16" height="16" alt=""> Pharmacy / medical store: no batch number and expiry date tracking yet
+- <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/shirt.svg" width="16" height="16" alt=""> Garments and shoes: no size and colour variants yet
+- <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/burger.svg" width="16" height="16" alt=""> Restaurant and cafe: no tables, kitchen orders (KOT) or recipes
+- <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/hospital.svg" width="16" height="16" alt=""> Clinics, schools, salons and other service businesses: this is an inventory and sales system, not appointments
 
-### Every business also gets
+### <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/layer-group.svg" width="16" height="16" alt=""> Every business also gets
 
 Cash book, customer and supplier ledgers, expenses, cheques, bank vouchers, employee salary, and alerts (money to receive, money to pay, low stock, salary due, cheques due) on screen, as Windows notifications and on WhatsApp.
 
-## Download
+## <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/download.svg" width="16" height="16" alt=""> Download
 
 Go to **[Releases](../../releases/latest)** and download **`RS-POS-Setup-x.y.z.exe`**.
 
@@ -65,9 +65,9 @@ Open **File › Settings › Demo data** and click **Add demo data**. It adds sa
 - Database: `C:\ProgramData\RS POS\db`
 - Backups (made when you close the software): `C:\ProgramData\RS POS\backup`
 
-## 📩 Let's Work Together
+## <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/envelope.svg" width="16" height="16" alt=""> Let's Work Together
 
-- 💬 WhatsApp: https://wa.me/923435347417
-- 📧 Email: Contact@rameezscripts.com
+- <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/brands/whatsapp.svg" width="16" height="16" alt=""> WhatsApp: https://wa.me/923435347417
+- <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/envelope.svg" width="16" height="16" alt=""> Email: Contact@rameezscripts.com
 
 Built by **Rameez Scripts** · https://rameezscripts.com
