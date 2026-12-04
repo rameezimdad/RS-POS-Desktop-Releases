@@ -55,6 +55,16 @@ The first start takes about a minute while the database is prepared. After that 
 
 Open **File › Settings › Demo data** and click **Add demo data**. It adds sample products, customers, suppliers, sales, purchases, vouchers, cheques and employees. Click **Delete demo data** to remove them again; anything you used in your own entries is kept.
 
+## <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/clock-rotate-left.svg" width="16" height="16" alt=""> Backup and restore
+
+Open **File › Backup & Restore**.
+
+- **Back up now** saves a full copy of your data in one click.
+- **Automatic backup**: one backup a day, made when the software opens and refreshed each time it closes. The last 30 days are kept (you can change the number).
+- **Second copy**: pick a folder on another drive, a USB drive or your Google Drive / OneDrive folder, and every backup is copied there too, so your data survives if the PC breaks.
+- **Restore**: pick a backup from the list or from a file. A safety copy of the current data is made first, so a restore can be undone. Only the owner account (admin) can restore.
+- **New PC**: install RS POS, sign in with `admin` / `1`, then Restore from a file and pick your backup.
+
 ## Needs
 
 - Windows 10 or 11, 64-bit
@@ -63,7 +73,7 @@ Open **File › Settings › Demo data** and click **Add demo data**. It adds sa
 ## Where your data is kept
 
 - Database: `C:\ProgramData\RS POS\db`
-- Backups (made when you close the software): `C:\ProgramData\RS POS\backup`
+- Backups: `C:\ProgramData\RS POS\backup`
 
 ## <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/envelope.svg" width="16" height="16" alt=""> Let's Work Together
 
