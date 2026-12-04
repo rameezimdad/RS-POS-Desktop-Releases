@@ -63,6 +63,14 @@ Open **File › Settings › Demo data** and click **Add demo data**. It adds sa
 - Your licence, its end date and a **Move licence** button are in **File › License**. Moving to a new shop or a new main PC keeps the same end date.
 - To buy or renew a key: WhatsApp https://wa.me/923435347417
 
+## <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/cloud-arrow-down.svg" width="16" height="16" alt=""> Updates itself
+
+From version 1.0.8 on, RS POS updates itself. When the PC is online it downloads the new version in the background, checks that the file is exactly the one we published, and installs it the next time RS POS opens.
+
+- Your sales, stock, customers and accounts are not touched: only the program files change.
+- A full backup of your data is made before every update. If the backup cannot be made, the update waits.
+- No admin password, nothing to click. You can see the version and check by hand in **File › Settings › Updates**.
+
 ## <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.5.1/svgs/solid/clock-rotate-left.svg" width="16" height="16" alt=""> Backup and restore
 
 Open **File › Backup & Restore**.
